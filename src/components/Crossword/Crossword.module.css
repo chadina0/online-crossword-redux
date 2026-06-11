@@ -1,0 +1,68 @@
+.crossword {
+    margin-top: 0;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+}
+
+.cellWrapper {
+    position: relative;
+    width: 50px;
+    height: 50px;
+}
+
+.cell {
+    width: 50px;
+    height: 50px;
+
+    border: 2px solid #333;
+
+    text-align: center;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    background-color: white;
+
+    box-sizing: border-box;
+    outline: none;
+
+    transition: all 0.15s ease;
+}
+
+.emptyCell {
+    width: 50px;
+    height: 50px;
+
+    background-color: #42405d;
+    border: 1px solid #000000;
+
+    box-sizing: border-box;
+}
+
+.number {
+    position: absolute;
+
+    top: 2px;
+    left: 4px;
+
+    font-size: 10px;
+    color: gray;
+}
+
+.message {
+    color: green;
+    margin-bottom: 20px;
+}
+
+.activeCell {
+    background-color: #fff3b0;
+    border-color: #ffcc00;
+}
+
+.locked {
+    background-color: #b7f7b7;
+    border-color: #4caf50;
+}

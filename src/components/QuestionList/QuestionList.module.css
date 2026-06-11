@@ -1,0 +1,81 @@
+.questions {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+
+    text-align: left;
+}
+
+.question {
+    padding: 10px;
+    margin-bottom: 10px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.question:hover {
+    background-color: #f3f3f3;
+}
+
+.activeQuestion {
+    background-color: #d8ead8;
+}
+
+.direction {
+    color: gray;
+    font-weight: bold;
+}
+
+.hints {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+}
+
+.hintButton {
+    width: 100%;
+    padding: 12px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: #fff3b0;
+
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.hintButton:hover {
+    background-color: #ffe066;
+}
+
+.hintCounter {
+    margin-top: 12px;
+    color: #555;
+    font-weight: bold;
+}
+
+.timerBox {
+    margin-bottom: 20px;
+    padding: 10px;
+
+    background-color: #f7f7f7;
+    border-radius: 10px;
+
+    text-align: center;
+}
+
+.timerBox h2 {
+    margin-top: 0;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.timer {
+    font-size: 20px;
+    font-weight: bold;
+}
